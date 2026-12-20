@@ -1,5 +1,5 @@
 {
-  "downloadBase": "https://github.com/k1008666-hub/k1008/releases/download/v1.0.7/",
+  "downloadBase": "https://github.com/K1008666/k1008/releases/download/v1.0.7/",
   "versions": { "game": "1.0.7", "tools": "1.0" },
   "games": [
     { "title": "《一字归途》完整版", "version": "1.0.7", "platform": "Windows 64 位", "label": "完整版", "file": "Sumikawa-1.0.7-Windows.zip" },

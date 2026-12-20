@@ -10,7 +10,7 @@
    "platform": "Windows 64 位",
    "label": "完整版",
    "file": "Sumikawa-1.0.7-Windows.zip",
-   "url": "https://github.com/k1008666-hub/k1008/releases/download/v1.0.7/Sumikawa-1.0.7-Windows.zip",
+   "url": "https://github.com/K1008666/k1008/releases/download/v1.0.7/Sumikawa-1.0.7-Windows.zip",
    "size": 875074085,
    "sha256": "51b795bf48cdaced3bba62a0aafa2a2a6018b949855294af62870cd3099f9ee2"
   },
@@ -20,7 +20,7 @@
    "platform": "给已安装的玩家，在游戏内选择",
    "label": "更新包",
    "file": "Sumikawa-1.0.7.sumi",
-   "url": "https://github.com/k1008666-hub/k1008/releases/download/v1.0.7/Sumikawa-1.0.7.sumi",
+   "url": "https://github.com/K1008666/k1008/releases/download/v1.0.7/Sumikawa-1.0.7.sumi",
    "size": 157412,
    "sha256": "3886047e736c4e8d9f85272c7951703cb2c7887fa06b6acb2ac34c29fd014aab"
   }
@@ -32,7 +32,7 @@
    "platform": "Windows 64 位",
    "label": "Windows 版",
    "file": "K1008Toolbox-Windows-x64.zip",
-   "url": "https://github.com/k1008666-hub/k1008/releases/download/v1.0.7/K1008Toolbox-Windows-x64.zip",
+   "url": "https://github.com/K1008666/k1008/releases/download/v1.0.7/K1008Toolbox-Windows-x64.zip",
    "size": 365745127,
    "sha256": "1645678a4b27b1c806e59e5e543149b172ed2167d51c9f930cf34bc1c4967ba7"
   },
@@ -42,7 +42,7 @@
    "platform": "macOS，Apple 芯片",
    "label": "macOS 版",
    "file": "K1008Toolbox-macOS-arm64.tar.gz",
-   "url": "https://github.com/k1008666-hub/k1008/releases/download/v1.0.7/K1008Toolbox-macOS-arm64.tar.gz",
+   "url": "https://github.com/K1008666/k1008/releases/download/v1.0.7/K1008Toolbox-macOS-arm64.tar.gz",
    "size": 42212627,
    "sha256": "43b85e619431f1c88b8bc778c0c41ef4976a619e6e17dd43d0181e6197a2e93b"
   }
