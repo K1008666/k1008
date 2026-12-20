@@ -1,0 +1,12 @@
+{
+  "downloadBase": "https://github.com/k1008666-hub/k1008/releases/download/v1.0.7/",
+  "versions": { "game": "1.0.7", "tools": "1.0" },
+  "games": [
+    { "title": "《一字归途》完整版", "version": "1.0.7", "platform": "Windows 64 位", "label": "完整版", "file": "Sumikawa-1.0.7-Windows.zip" },
+    { "title": "《一字归途》更新包", "version": "1.0.7", "platform": "给已安装的玩家，在游戏内选择", "label": "更新包", "file": "Sumikawa-1.0.7.sumi" }
+  ],
+  "tools": [
+    { "title": "K1008 工具箱 Windows 版", "version": "1.0", "platform": "Windows 64 位", "label": "Windows 版", "file": "K1008Toolbox-Windows-x64.zip" },
+    { "title": "K1008 工具箱 macOS 版", "version": "1.0", "platform": "macOS，Apple 芯片", "label": "macOS 版", "file": "K1008Toolbox-macOS-arm64.tar.gz" }
+  ]
+}
