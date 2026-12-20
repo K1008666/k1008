@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K1008：独立游戏《一字归途》与 K1008 工具箱下载</title>
+<meta name="description" content="K1008 的作品站：在浏览器里直接下载像素日语打字游戏《一字归途》和 Windows、macOS 版 K1008 工具箱。">
+<meta property="og:title" content="K1008：《一字归途》与 K1008 工具箱">
+<meta property="og:description" content="浏览器直接下载，无需登录，附 SHA-256 校验值。">
+<link rel="icon" href="assets/toolbox.png">
+<meta name="theme-color" content="#f4efe6">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#games">跳到下载</a>
+<header class="nav">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><img src="assets/toolbox.png" alt="" width="28" height="28"><span>K1008</span></a>
+    <nav aria-label="主导航"><a href="#games">游戏</a><a href="#tools">工具箱</a><a href="#help">安装说明</a></nav>
+    <a class="btn" href="#games">下载游戏</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="note">当前版本：游戏 <span data-v="game">1.0.7</span>，工具箱 <span data-v="tools">1.0</span></p>
+      <h1 id="h1">K1008 作品站：<br>日语打字游戏与效率工具箱</h1>
+      <p class="lead">点按钮就能在浏览器里下载《一字归途》Windows 版，以及支持 Windows 和 Apple 芯片 Mac 的 K1008 工具箱。不用登录，每个文件都附 SHA-256 校验值。</p>
+      <div class="row"><a class="btn" href="#games">下载《一字归途》</a><a class="btn alt" href="#tools">下载 K1008 工具箱</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="games" class="sec" aria-labelledby="h-games">
+  <div class="wrap">
+    <div>
+      <h2 id="h-games">《一字归途》，在像素小镇练日语打字</h2>
+      <p class="lead">主角在澄川小镇一年四季里打工、写信、赶电车，每一句台词都要用罗马音或假名打出来。游戏自带中文字幕和提示。</p>
+      <div class="cards" id="game-cards"></div>
+    </div>
+  </div>
+</section>
+
+<section id="tools" class="sec alt" aria-labelledby="h-tools">
+  <div class="wrap">
+    <h2 id="h-tools">K1008 工具箱，四个常用工具装在一起</h2>
+    <div class="tool-grid">
+      <article><img src="assets/ytdlp.png" alt="" width="56" height="56"><h3>下载在线视频</h3><p>基于 yt-dlp，选画质、探测格式、配代理和字幕。</p></article>
+      <article><img src="assets/quicksnap.png" alt="" width="56" height="56"><h3>截图和录屏</h3><p>全屏、窗口、区域截图，快捷键录屏，托盘常驻。</p></article>
+      <article><img src="assets/livetranslate.png" alt="" width="56" height="56"><h3>翻译屏幕文字</h3><p>框选或全屏识别，译文以透明浮层贴在原文上。</p></article>
+      <article><img src="assets/toolbox.png" alt="" width="56" height="56"><h3>统一启动器</h3><p>搜索、分类、主题色，也能添加你自己的程序。</p></article>
+    </div>
+    <div class="cards" id="tool-cards"></div>
+  </div>
+</section>
+
+<section id="help" class="sec" aria-labelledby="h-help">
+  <div class="wrap help">
+    <h2 id="h-help">安装说明</h2>
+    <div class="help-grid">
+      <div><h3>游戏 Windows 版</h3><p>完整解压到可写目录，双击 <code>Game.exe</code>。存档在 <code>www\save-sumikawa</code>，换新版前先备份它。</p></div>
+      <div><h3>老玩家更新</h3><p>下载 <code>.sumi</code> 更新包，在游戏标题画面选“游戏更新”，再选这个文件。存档会保留。</p></div>
+      <div><h3>工具箱 Windows 版</h3><p>解压后运行 <code>K1008工具箱.exe</code>。部分杀毒软件会拦截未签名程序，需手动放行。</p></div>
+      <div><h3>工具箱 macOS 版</h3><p>仅支持 Apple 芯片。终端里依次运行：</p>
+        <pre><code>tar -xzvf K1008Toolbox-macOS-arm64.tar.gz
+bash setup-mac.sh</code></pre><button class="btn alt copy" data-copy="tar -xzvf K1008Toolbox-macOS-arm64.tar.gz && bash setup-mac.sh">复制命令</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>K1008 · <span id="year"></span></span><span>下载前可用 SHA-256 核对文件完整性。</span></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
